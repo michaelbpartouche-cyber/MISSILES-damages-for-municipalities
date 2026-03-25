@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.oref.org.il)",
+      "WebFetch(domain:he.wikipedia.org)",
+      "WebSearch"
+    ]
+  }
+}
